@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For page transitions, smooth modal reveals, and general UI polish"
+  "date-fns": "For formatting booking dates and times elegantly"
+  "clsx": "For merging tailwind classes conditionally"
+  "tailwind-merge": "For merging tailwind classes conditionally"
+
+images:
+  - path: "artifacts/local-service-market/public/images/hero.png"
+    description: "A bright, clean, modern home interior with a friendly, professional tradesperson (plumber or electrician) looking at the camera smiling. Trustworthy, high quality, well-lit, premium service aesthetic."
+    aspect_ratio: "16:9"
+  - path: "artifacts/local-service-market/public/images/pattern-bg.png"
+    description: "Subtle, abstract geometric background pattern in light cool blue and slate tones. Very low opacity, elegant, clean."
+    aspect_ratio: "16:9"
+
+notes:
+  - Using @workspace/api-client-react for all API interactions
+  - Relying on lucide-react for all icons
+  - Forms use controlled local state for simplicity and robust integration with the generated Orval mutations

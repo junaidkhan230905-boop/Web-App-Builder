@@ -1,0 +1,292 @@
+Create a COMPLETE production-ready full-stack web application using PHP, MySQL, HTML, CSS, and JavaScript for a local services marketplace named "Local Service Market".
+
+The system should function like a mini home-services platform where customers book services, professionals accept jobs, and admins manage the system.
+
+The application must be FULLY WORKING, secure, organized, and deployable on XAMPP, web hosting, or Replit PHP environment WITHOUT missing components.
+
+==================================================
+GENERAL REQUIREMENTS
+==================================================
+
+• Responsive modern UI
+• Clean navigation bar
+• Secure coding practices
+• Session-based authentication
+• Role-based dashboards
+• Prepared statements for database
+• Password hashing
+• Flash messages
+• Organized folder structure
+• Production-ready code
+• Commented files
+• No broken functionality
+
+==================================================
+USER ROLES
+==================================================
+
+1) Customer (User)
+2) Service Professional
+3) Admin
+
+Provide separate dashboards with role-based access control.
+
+==================================================
+AUTHENTICATION & OTP VERIFICATION
+==================================================
+
+Registration:
+
+• User selects role: Customer or Professional
+• Email-based registration
+• Secure password hashing
+• Generate 6-digit OTP for first-time signup
+• Send OTP to user's email instantly
+• Account activated ONLY after OTP verification
+
+OTP requirements:
+
+• Expiry time (5 minutes)
+• Limit attempts
+• Resend OTP option
+• Store hashed OTP in database
+• Prevent login before verification
+
+Login:
+
+• Secure login with sessions
+• Block unverified accounts
+• Logout button in top-right corner
+• Redirect to correct dashboard
+
+Flash messages:
+
+• "Registration successful. Please verify OTP."
+• "Login successful. Welcome back!"
+
+==================================================
+CUSTOMER DASHBOARD
+==================================================
+
+Customer can:
+
+• Browse services (Plumbing, Electrical, Cleaning, etc.)
+• Book service with date & time
+• Provide address and description
+• Receive UNIQUE Booking ID
+• View "My Bookings"
+• Track status in real time
+• Cancel booking before acceptance
+• View assigned professional details
+• Booking history
+• Notification center
+• Profile management
+• Logout button
+
+==================================================
+BOOKING STATUS SYSTEM
+==================================================
+
+Statuses:
+
+• Pending
+• Accepted
+• Assigned
+• In Progress
+• Completed
+• Cancelled
+
+Requirements:
+
+• Color-coded badges
+• Booking details page
+• Full timeline of status updates
+• Professional details & contact info
+
+==================================================
+PROFESSIONAL DASHBOARD
+==================================================
+
+Professional can:
+
+• View service requests in their category
+• Accept or reject jobs
+• View customer details & address
+• Manage availability
+• View accepted jobs
+• Mark jobs In Progress or Completed
+
+On acceptance:
+
+• Status changes to Assigned
+• Customer receives confirmation message and email
+• Show professional name, contact, schedule
+
+==================================================
+ADMIN PANEL
+==================================================
+
+Admin can:
+
+• View all customers
+• View all professionals
+• Approve or reject professionals
+• View all bookings
+• Assign jobs manually
+• Manage service categories
+• Delete users
+• View statistics dashboard
+• View email logs
+• View OTP verification logs
+• View chatbot usage summary (optional)
+• Secure admin login
+
+==================================================
+CHATBOT FEATURE
+==================================================
+
+Add rule-based chatbot on ALL pages:
+
+• Bottom-right floating chat widget
+• Toggle open/close
+• Built with HTML, CSS, JS, PHP
+• Answers FAQs about services, booking, pricing, timing, contact
+• Greeting detection (hi, hello, etc.)
+• If user types "agent" or "human":
+  → Show: "Our support team will contact you shortly."
+
+==================================================
+REAL-TIME ALERTS & NOTIFICATIONS
+==================================================
+
+Use session-based flash messages:
+
+• After login → "Login successful"
+• After booking → "Booking placed successfully"
+• After acceptance → "Your request has been accepted"
+• After completion → "Service completed successfully"
+
+Notification Center shows:
+
+• Booking updates
+• Status changes
+• System alerts
+
+==================================================
+LIVE EMAIL SYSTEM (REAL SMTP)
+==================================================
+
+Implement REAL email sending using SMTP and PHPMailer.
+
+Compatible with Gmail or other SMTP providers.
+
+Send live emails for:
+
+1. Registration confirmation
+2. OTP verification
+3. Booking confirmation (with Booking ID)
+4. Professional acceptance notification
+5. Job completion notification
+6. Password reset (optional)
+
+Each email must include:
+
+• Customer name
+• Booking ID
+• Service name
+• Address
+• Date & time
+• Professional details
+• Contact info
+• Current status
+• Website name: "Local Service Market"
+
+Use HTML email templates.
+
+Store email logs in database.
+
+==================================================
+BOOKING WORKFLOW
+==================================================
+
+1. Customer submits booking request
+2. Unique Booking ID generated
+3. Request appears to professionals
+4. Professional accepts/rejects
+5. Customer receives confirmation + email
+6. Job progresses through statuses
+7. Completion confirmation sent
+
+==================================================
+DATABASE REQUIREMENTS
+==================================================
+
+Use MySQL tables:
+
+• users
+• professionals
+• admins
+• services
+• categories
+• bookings
+• notifications
+• email_logs
+• otp_verifications
+
+Provide complete SQL file.
+
+==================================================
+FRONTEND PAGES
+==================================================
+
+• Home page
+• About page
+• Contact page
+• Login/Register
+• OTP verification page
+• Dashboards for each role
+• Booking pages
+• Profile pages
+• Booking details page
+
+==================================================
+TECHNICAL REQUIREMENTS
+==================================================
+
+• PHP backend
+• MySQL database
+• HTML/CSS/JS frontend
+• AJAX where appropriate
+• Secure input validation
+• Error handling for SMTP failures
+• Compatible with XAMPP and hosting
+• Do NOT omit any required components
+
+==================================================
+FOLDER STRUCTURE
+==================================================
+
+Provide organized structure:
+
+/config
+/includes
+/assets
+/uploads
+/customer
+/professional
+/admin
+
+==================================================
+OUTPUT REQUIRED
+==================================================
+
+Generate ALL files needed:
+
+• PHP files
+• CSS & JavaScript
+• Database SQL file
+• PHPMailer setup
+• Configuration files
+• Chatbot components
+
+The application must run immediately after configuration and be ready for deployment.
