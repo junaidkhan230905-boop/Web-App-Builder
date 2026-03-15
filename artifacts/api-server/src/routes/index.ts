@@ -8,6 +8,7 @@ import notificationsRouter from "./notifications";
 import adminRouter from "./admin";
 import chatbotRouter from "./chatbot";
 import profileRouter from "./profile";
+import contactRouter from "./contact";
 
 const router: IRouter = Router();
 
@@ -20,5 +21,6 @@ router.use(notificationsRouter);
 router.use(adminRouter);
 router.use(chatbotRouter);
 router.use(profileRouter);
+router.use(contactRouter);
 
 export default router;
